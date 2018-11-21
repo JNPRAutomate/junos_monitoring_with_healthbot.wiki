@@ -4,7 +4,7 @@ The data model is Healthbot specific. It is described in YANG.
 
 # Healthbot configuration using CLI end to end demo
 
-in this end to end demo, we will use Healthbot CLI to:
+we will use Healthbot CLI to:
 - create devices
 - create a topic and a rule
 - create a playbook
@@ -14,13 +14,12 @@ in this end to end demo, we will use Healthbot CLI to:
 
 ssh to healthbot and start a shell session in the MGD container
 ```
-ssh healthbot
-docker ps | grep mgd
-docker exec -it <container_id> bash
+$ docker ps | grep mgd
+$ docker exec -it <container_id> bash
 ```
 Example with container_id b0841c08522a
 ```
-docker exec -it b0841c08522a bash
+$ docker exec -it b0841c08522a bash
 ```
 start cli
 ```
@@ -219,6 +218,6 @@ authentication {
 ```
 deploy the change from mgd to heathbot
 ```
-root@b0841c08522a> request iceberg deploy action merge
+root@b0841c08522a> request iceberg deploy
 
 ```
