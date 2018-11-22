@@ -5,11 +5,17 @@ This repository has a notebook [healthbot.ipynb](https://github.com/ksator/junos
 
 ### Install Jupyter notebook
 
+Install pip3
 ```
-$ sudo pip install jupyter
+$ sudo apt-get install python3-pip
 ```
+Install Jupyter 
 ```
-$ pip list | grep jupyter
+$ pip3 install jupyter
+```
+Verify
+```
+$ pip3 list | grep jupyter
 jupyter                            1.0.0      
 jupyter-client                     5.2.3      
 jupyter-console                    5.2.0      
@@ -22,7 +28,8 @@ $ jupyter --version
 
 ### install the ```requests``` python library
 
-This repository has a notebook [healthbot.ipynb](https://github.com/ksator/junos_monitoring_with_healthbot/blob/master/healthbot.ipynb) that contains a basic healthbot REST API demo using live python code (using the python module ```requests```).   
+This repository has a notebook [healthbot.ipynb](https://github.com/ksator/junos_monitoring_with_healthbot/blob/master/healthbot.ipynb) that contains live python code making rest calls to healthbot (using the python module ```requests```).  
+
 run this command on ubuntu to install the ```requests``` python library
 ```
 $ pip install requests
