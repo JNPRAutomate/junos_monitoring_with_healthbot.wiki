@@ -9,11 +9,11 @@ It is plugin-driven (it has input plugins, output plugins, ...)
 Heathbot uses telegraf to collect data using SNMP (SNMP input plugin) and write the data collected to influxdb (influxdb output plugin).  
 
 ## Healthbot configuration examples to collect data using SNMP
-If you are looking for healthbot configuration examples to collect data using SNMP, you can refer to these demos:
-- https://github.com/ksator/junos_monitoring_with_healthbot/wiki/05.-Healthbot-CLI
-- https://github.com/ksator/junos_monitoring_with_healthbot/wiki/13.-Healthbot-REST-calls-with-Python
+If you are looking for healthbot configuration examples to collect data using SNMP, you can refer to these demos described in the wiki page `Healthbot CLI` and `Healthbot REST calls with Python`
 
 ## Telegraf hands on
+
+This section can be useful for troubleshooting purpose.  
 
 ssh to healthbot and run this command to list telegraf containers
 ```
@@ -51,6 +51,8 @@ bash-4.3# exit
 ```
 
 ## How to test SNMP from Ubuntu  
+
+This section can be useful for troubleshooting purpose.  
 
 ```
 $ sudo apt install snmp

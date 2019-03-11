@@ -1,21 +1,36 @@
-Welcome to the wiki!
+Welcome to the wiki of this awesome project!
 
-## About Healthbot
-You can use Healthbot to collect data from the network, store the data collected, process the data collected.  
-Here's the Healthbot documentation https://techlibrary.juniper.net/documentation/product/en_US/contrail-healthbot 
+[About Healthbot](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/About-HealthBot)  
+[About this repository](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/About-this-repository)  
+[Lab description](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Lab-description)  
+[Junos packages](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Junos-packages)  
+[Openconfig yang modules](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Openconfig-yang-modules)  
+[YANG modules validation and tree representation](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/YANG-modules-validation-and-tree-representation)  
+[Junos configuration](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Junos-configuration)  
+[HealthBot installation](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/HealthBot-installation)  
+[Healthbot building blocks](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Healthbot-building-blocks)  
+[Healthbot rules in this repo](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Healthbot-rules-in-this-repo)  
+[Healthbot CLI](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Healthbot-CLI)  
+[Healthbot NETCONF and YANG](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Healthbot-NETCONF-and-YANG)  
+[Healthbot files management (rules, playbooks) with CLI](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Healthbot-files-management-(rules,-playbooks)-with-CLI)  
+[Healthbot files management (rules, playbooks, functions, tables and views) with CURL](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Healthbot-files-management-(rules,-playbooks,-functions,-tables-and-views)-with-CURL)  
+[Healthbot files management (rules, playbooks, functions, tables and views) with Python](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Healthbot-files-management-(rules,-playbooks,-functions,-tables-and-views)-with-Python)  
+[Healthbot REST calls with CURL](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Healthbot-REST-calls-with-CURL)  
+[Healthbot REST calls with Jupyter notebook](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Healthbot-REST-calls-with-Jupyter-notebook)  
+[Healthbot REST calls with Python](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Healthbot-REST-calls-with-Python)  
+[Healthbot REST calls with Ansible](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Healthbot-REST-calls-with-Ansible)  
+[Telegraf troubleshooting](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Telegraf-troubleshooting)  
+[iagent troubleshooting](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/iagent-troubleshooting)  
+[Influxdb troubleshooting using CLI](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Influxdb-troubleshooting-using-CLI)  
+[Influxdb troubleshooting using python](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Influxdb-troubleshooting-using-python)  
+[Kapacitor troubleshooting](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Kapacitor-troubleshooting)  
+[Basic Healthbot demo](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Basic-Healthbot-demo)  
+[Closed loop automation (demo with interfaces admin status enforcement)](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Closed-loop-automation-(demo-with-interfaces-admin-status-enforcement))  
+[Cross devices correlation (demo with BGP troubleshooting)](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Cross-devices-correlation-(demo-with-BGP-troubleshooting))  
+[Cross devices correlation and closed loop automation (demo with MTU mismatch automatic correction)](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Cross-devices-correlation-and-closed-loop-automation-(demo-with-MTU-mismatch-automatic-correction))  
+[Automated zoom in and zoom out for root cause analysis (demo with BGP)](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Automated-zoom-in-and-zoom-out-for-root-cause-analysis-(demo-with-BGP))  
+[Machine learning for anomaly detection (demo with BGP prefixes received)](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Machine-learning-for-anomaly-detection-(demo-with-BGP-prefixes-received))  
+[Physical topology validation (demo with LLDP)](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/physical-topology-validation-(demo-with-LLDP))  
+[Jtimon troubleshooting](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/Jtimon-troubleshooting)  
+[Event driven automation with webhook notifications (demo with Healthbot and SaltStack)](https://github.com/ksator/junos_monitoring_with_healthbot/wiki/event-driven-automation-with-webhook-notifications-(demo-with-Healthbot-and-SaltStack))  
 
-## About this repository
-
-This repository has healthbot automation examples and healthbot configuration examples.  
-It describes some of the heathbot components.  
-
-## Instructions
-
-- Download Healthbot from https://support.juniper.net/support/downloads/  
-- Install Healthbot  
-- Start Healthbot
-  - ```$ healthbot start```  
-- clone this repository
-  - ```$ git clone https://github.com/ksator/junos_monitoring_with_healthbot.git```
-  - ```$ cd junos_monitoring_with_healthbot```
-- Visit the repository wiki to get the instructions https://github.com/ksator/junos_monitoring_with_healthbot/wiki
